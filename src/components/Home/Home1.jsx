@@ -42,12 +42,12 @@ export default function Home1() {
                 <button className="border border-[#FF4242] text-[#FF4242] dark:text-[#FF4242] dark:border-[#FF4242] px-6 sm:px-8 py-3 sm:py-4 font-bold hover:bg-[#FF4242] hover:text-white transition">
                   About us
                 </button>
-                <button className="bg-gradient-to-r from-[#FF7A1B] to-[#FF4242] text-white px-6 sm:px-8 py-3 sm:py-4 font-bold">
+                <button className="bg--to-r from-[#FF7A1B] to-[#FF4242] text-white px-6 sm:px-8 py-3 sm:py-4 font-bold">
                   Explore courses
                 </button>
               </div>
             </div>
-
+                      
             <div className="md:w-1/2 flex justify-center">
               <img
                 src="/illustration.png"
